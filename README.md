@@ -31,14 +31,14 @@
 ## Open-Plan Home
 
 <p align="center">
-  <img src="assets/home.jpg" alt="Open-plan home showing the robot's exploration path and 3D scene memory">
+  <img src="assets/home.jpg" width="720" alt="Open-plan home showing the robot's exploration path and 3D scene memory">
 </p>
 <p align="center">
   <em>SMART maps 80 objects to four regions, distinguishing the kitchen and living area without a wall.</em>
 </p>
 
 <p align="center">
-  <img src="assets/home-navigation.jpg" alt="Sixteen navigation requests and their target locations, including three tissue boxes in different rooms">
+  <img src="assets/home-navigation.jpg" width="720" alt="Sixteen navigation requests and their target locations, including three tissue boxes in different rooms">
 </p>
 <p align="center">
   <em>The robot completed 16 requests, including finding tissue boxes in three different rooms.</em>
@@ -47,14 +47,14 @@
 ## Workspace Environment
 
 <p align="center">
-  <img src="assets/workspace-exploration.jpg" alt="Six snapshots of the growing workspace map from 44 to 448 seconds">
+  <img src="assets/workspace-exploration.jpg" width="720" alt="Six snapshots of the growing workspace map from 44 to 448 seconds">
 </p>
 <p align="center">
   <em>In 448 seconds, the robot mapped 380 objects across nine functional regions.</em>
 </p>
 
 <p align="center">
-  <img src="assets/workspace.jpg" alt="Routes through the workspace and navigation targets grouped by room">
+  <img src="assets/workspace.jpg" width="720" alt="Routes through the workspace and navigation targets grouped by room">
 </p>
 <p align="center">
   <em>The robot used the same memory to complete all 21 navigation requests.</em>
@@ -63,7 +63,7 @@
 ## Changing Environment
 
 <p align="center">
-  <img src="assets/changes.jpg" alt="Scene memory updates after a first-aid kit was removed and a jar was moved">
+  <img src="assets/changes.jpg" width="720" alt="Scene memory updates after a first-aid kit was removed and a jar was moved">
 </p>
 <p align="center">
   <em>During a one-hour run, SMART revised its memory as people moved, removed and returned objects.</em>

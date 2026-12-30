@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121212">
+<meta name="description" content="SMART lets a mobile robot use gaps in its 3D scene memory to guide exploration and revise object locations during language-guided navigation.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>SMART · Self-Refining Scene Memory toward Open-World Robot Autonomy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3v18l16-9z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h5v18H5zm9 0h5v18h-5z"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M12 2v19M4 13l8 8 8-8"/></symbol>
+ <symbol id="link" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M5 19 19 5M6 5h13v13"/></symbol>
+</svg>
+<header id="top">
+ <div class="cinema" aria-hidden="true">
+  <div class="camera"><video muted loop playsinline preload="auto" poster="assets/home-sync.jpg" src="assets/home-sync.mp4"></video></div>
+  <div class="memory">
+   <canvas width="432" height="406"></canvas>
+   <div class="memory-key">Scene memory <span id="memory-clock">0:28</span></div>
+  </div>
+ </div>
+ <nav aria-label="Project links">
+  <a href="#video" id="watch"><svg aria-hidden="true"><use href="#play"/></svg>Video</a>
+  <a href="https://arxiv.org/abs/2612.09451" rel="noopener noreferrer" target="_blank">arXiv<svg aria-hidden="true"><use href="#link"/></svg></a>
+  <a class="github" href="https://github.com/Robotics-STAR-Lab/SMART" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"><path d="M8 .4a7.8 7.8 0 0 0-2.47 15.2c.39.07.54-.17.54-.38v-1.47c-2.18.47-2.64-.92-2.64-.92-.36-.9-.87-1.14-.87-1.14-.71-.48.05-.47.05-.47.78.06 1.19.81 1.19.81.7 1.2 1.83.85 2.28.65.07-.51.27-.85.49-1.05-1.74-.2-3.56-.87-3.56-3.87 0-.85.3-1.55.8-2.1-.08-.2-.35-.99.08-2.07 0 0 .65-.21 2.15.8a7.5 7.5 0 0 1 3.92 0c1.49-1.01 2.15-.8 2.15-.8.43 1.08.16 1.87.08 2.07.5.55.8 1.25.8 2.1 0 3.01-1.83 3.67-3.57 3.86.28.25.53.72.53 1.45v2.15c0 .21.14.45.54.38A7.8 7.8 0 0 0 8 .4Z"/></svg>GitHub</a>
+ </nav>
+ <h1 class="title"><img src="assets/smart.svg" alt="SMART — Self-refining Memory for Autonomous RoboTs" width="1720" height="620"></h1>
+ <div class="hero-bottom">
+  <div class="cover-controls">
+   <button id="toggle" aria-label="Pause"><svg><use href="#pause"/></svg></button>
+   <span>Open-plan home</span><span>5×</span>
+  </div>
+  <a class="down" href="#paper" aria-label="Scroll to project details"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+ </div>
+</header>
+<main>
+<section id="paper" class="wrap">
+ <h2 class="paper-title">Self-Refining <span>Scene Memory</span> toward<br> <span>Open-World</span> <span>Robot Autonomy</span></h2>
+ <div class="byline" role="group" aria-label="Authors" aria-describedby="author-notes">
+  <div class="names">
+   <span><a href="https://zager-zhang.github.io/" target="_blank" rel="noopener noreferrer">Mingjie Zhang</a><sup>*</sup></span>
+   <span>Tengkai Zhuang<sup>*</sup></span>
+   <span>Xinlu Yan</span>
+   <span>Chengkai Wu</span>
+   <span>Guiyong Zheng</span>
+   <span>Jinni Zhou</span>
+   <span>Jie Mei</span>
+   <span>Jun Ma</span>
+   <span>Boyu Zhou<sup>†</sup></span>
+  </div>
+  <div class="contributions" id="author-notes"><span>* Equal contribution</span><span>† Corresponding author</span></div>
+ </div>
+ <article class="overview movie-row" id="video">
+  <div class="main-player">
+   <h3>Main Video</h3>
+   <figure class="player">
+    <video playsinline controls preload="metadata" data-rate="1.25" poster="assets/film-first.jpg" src="assets/film.mp4" aria-label="Main Video"></video>
+   </figure>
+  </div>
+  <div class="abstract">
+   <h3>Overview</h3>
+   <p>SMART selects viewpoints to fill gaps in its 3D scene memory. Each observation refines the graph of objects and functional regions.</p>
+   <div class="cue-list">
+    <button data-time="0"><time>0:00</time><span>Introduction to SMART</span><svg aria-hidden="true"><use href="#play"/></svg></button>
+    <button data-time="65.2"><time>1:05</time><span>System Overview</span><svg aria-hidden="true"><use href="#play"/></svg></button>
+    <button data-time="75.7"><time>1:16</time><span>Workspace Environment</span><svg aria-hidden="true"><use href="#play"/></svg></button>
+    <button data-time="138.7"><time>2:19</time><span>Open-Plan Home</span><svg aria-hidden="true"><use href="#play"/></svg></button>
+    <button data-time="193.3"><time>3:13</time><span>1-Hour Stress Test</span><svg aria-hidden="true"><use href="#play"/></svg></button>
+   </div>
+  </div>
+ </article>
+</section>
+<section id="experiments" class="dark">
+ <div class="wrap">
+  <div class="experiment-intro">
+   <h2>Experiment Videos</h2>
+   <div class="jump-list"><a href="#s1">Workspace Environment<svg aria-hidden="true"><use href="#arrow"/></svg></a><a href="#s2">Open-Plan Home<svg aria-hidden="true"><use href="#arrow"/></svg></a><a href="#s3">1-Hour Stress Test<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+   <p class="help">Each video shows one continuous mission with onboard perception and planning.</p>
+  </div>
+  <article id="s1" class="movie-row experiment">
+   <figure class="player">
+    <video muted playsinline controls preload="metadata" data-rate="1.5" poster="assets/s1-first.jpg" src="assets/s1.mp4" aria-label="Workspace Environment"></video>
+   </figure>
+   <div class="transcript">
+    <h3>Workspace Environment</h3>
+    <p>SMART maps an unfamiliar workspace and distinguishes similar objects by the rooms they occupy.</p>
+    <div class="cue-list"><button data-time="0"><time>0:00</time><span>Initial exploration</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="65"><time>1:05</time><span>Connected rooms</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="151"><time>2:31</time><span>Object and region map</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="158"><time>2:38</time><span>Language-guided navigation</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="383"><time>6:23</time><span>Fire extinguishers by room</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="440"><time>7:20</time><span>Bins in different rooms</span><svg aria-hidden="true"><use href="#play"/></svg></button></div>
+   </div>
+  </article>
+  <article id="s2" class="movie-row experiment">
+   <figure class="player">
+    <video muted playsinline controls preload="metadata" data-rate="1.5" poster="assets/s2-first.jpg" src="assets/s2.mp4" aria-label="Open-plan home experiment"></video>
+   </figure>
+   <div class="transcript">
+    <h3>Open-Plan Home</h3>
+    <p>SMART identifies functional regions without dividing walls, helping the robot find the tissue box in the requested room.</p>
+    <div class="cue-list"><button data-time="0"><time>0:00</time><span>Mapping the open floor plan</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="45"><time>0:45</time><span>Navigation by object and region</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="108"><time>1:48</time><span>Turtle-shaped toy</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="167"><time>2:47</time><span>Tissue box in the kitchen</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="177"><time>2:57</time><span>Tissue box in the bedroom</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="185"><time>3:05</time><span>Tissue box in the bathroom</span><svg aria-hidden="true"><use href="#play"/></svg></button></div>
+   </div>
+  </article>
+  <article id="s3" class="movie-row experiment">
+   <figure class="player">
+    <video muted playsinline controls preload="metadata" data-rate="2" poster="assets/s3-first.jpg" src="assets/s3.mp4" aria-label="One-hour stress test in a changing environment"></video>
+   </figure>
+   <div class="transcript">
+    <h3>1-Hour Stress Test in a Changing Environment</h3>
+    <p>As people move, remove and return objects, the robot updates its scene memory without a reset.</p>
+    <div class="cue-list"><button data-time="0"><time>0:00</time><span>The 18 navigation targets</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="186"><time>3:06</time><span>First-aid kit removal</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="199"><time>3:19</time><span>First-aid kit returned</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="518"><time>8:38</time><span>Toy misidentification</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="760"><time>12:40</time><span>Nut jar relocation</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="806"><time>13:26</time><span>Rerouting to the jar</span><svg aria-hidden="true"><use href="#play"/></svg></button><button data-time="1203"><time>20:03</time><span>Final navigation requests</span><svg aria-hidden="true"><use href="#play"/></svg></button></div>
+   </div>
+  </article>
+ </div>
+</section>
+<section id="citation" class="wrap">
+ <details open>
+  <summary><span>Citation</span><span class="bib">BibTeX</span></summary>
+  <div class="citation-body">
+  <pre>@misc{zhang2026smart,
+  title = {{Self-Refining Scene Memory toward Open-World Robot Autonomy}},
+  author = {Zhang, Mingjie and Zhuang, Tengkai and Yan, Xinlu and Wu, Chengkai and
+            Zheng, Guiyong and Zhou, Jinni and Mei, Jie and Ma, Jun and Zhou, Boyu},
+  year = {2026},
+  archivePrefix = {arXiv},
+  eprint = {2612.09451},
+  url = {https://arxiv.org/abs/2612.09451}
+}</pre>
+  <button id="copy">Copy BibTeX</button>
+  </div>
+ </details>
+</section>
+</main>
+<footer class="wrap"><a href="#top" class="brand">SMART</a><a href="#video">Main Video</a><a href="#experiments">Experiments</a><a href="#top">Back to top ↑</a></footer>
+<script src="main.js"></script>
+</body></html>

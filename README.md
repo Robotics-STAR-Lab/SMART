@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.09451"><img src="assets/paper.svg" alt="Paper on arXiv"></a>
-  <a href="https://github.com/Robotics-STAR-Lab/SMART/tree/gh-pages"><img src="assets/homepage.svg" alt="SMART project page"></a>
+  <a href="https://robotics-star.com/SMART/"><img src="assets/homepage.svg" alt="SMART project page"></a>
   <a href="#citation"><img src="assets/citation.svg" alt="Cite with BibTeX"></a>
 </p>
 

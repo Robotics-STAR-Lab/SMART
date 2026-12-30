@@ -8,8 +8,8 @@
 <h2 align="center">Self-Refining Scene Memory toward<br>Open-World Robot Autonomy</h2>
 
 <p align="center">
-  <a href="https://zager-zhang.github.io/">Mingjie&nbsp;Zhang</a><sup>1∗</sup>, Tengkai&nbsp;Zhuang<sup>1∗</sup>, Xinlu&nbsp;Yan<sup>3</sup>, Chengkai&nbsp;Wu<sup>1</sup>, Guiyong&nbsp;Zheng<sup>4</sup>,<br>
-  Jinni&nbsp;Zhou<sup>1</sup>, Jie&nbsp;Mei<sup>3</sup>, Jun&nbsp;Ma<sup>1</sup>, Boyu&nbsp;Zhou<sup>2†</sup>
+  <a href="https://zager-zhang.github.io/">Mingjie&nbsp;Zhang</a><sup>1∗</sup>, <a href="https://tengkaiz.github.io/">Tengkai&nbsp;Zhuang</a><sup>1∗</sup>, <a href="https://tracylucia.github.io/">Xinlu&nbsp;Yan</a><sup>3</sup>, <a href="https://chengkaiwu.me/">Chengkai&nbsp;Wu</a><sup>1</sup>, <a href="https://gy920.github.io/">Guiyong&nbsp;Zheng</a><sup>4</sup>,<br>
+  Jinni&nbsp;Zhou<sup>1</sup>, Jie&nbsp;Mei<sup>3</sup>, <a href="https://personal.hkust-gz.edu.cn/junma/people-page.html">Jun&nbsp;Ma</a><sup>1</sup>, <a href="https://robotics-star.com/people">Boyu&nbsp;Zhou</a><sup>2†</sup>
 </p>
 
 <p align="center">

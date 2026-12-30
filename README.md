@@ -60,7 +60,7 @@
   <em>The robot used the same memory to complete all 21 navigation requests.</em>
 </p>
 
-## Changing Environment
+## 1-Hour Stress Test in a Changing Environment
 
 <p align="center">
   <img src="assets/changes.jpg" width="720" alt="Scene memory updates after a first-aid kit was removed and a jar was moved">

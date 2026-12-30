@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1588" height="270" viewBox="0 0 1588 270" role="img" aria-label="SMART">
+ <defs>
+  <linearGradient id="gold" x2="0" y2="1">
+   <stop stop-color="#fffef9"/>
+   <stop offset=".6" stop-color="#f3e9d6"/>
+   <stop offset="1" stop-color="#e3c486"/>
+  </linearGradient>
+  <path id="S" d="M249 13V103Q214 89 171 89Q143 89 132 96V102C212 104 260 116 260 183C260 249 208 270 114 270Q53 270 3 257V166Q40 181 84 181Q110 181 120 175V169C47 169 0 155 0 90C0 22 51 0 141 0Q204 0 249 13Z"/>
+  <path id="M" d="M0 7H185L202 141H210L227 7H410V263H291V130H283L249 263H161L128 130H120V263H0Z"/>
+  <path id="A" fill-rule="evenodd" d="M0 263L45 7H278L324 263H182L179 231H144L141 263ZM152 155H172L165 92H159Z"/>
+  <path id="R" fill-rule="evenodd" d="M0 7H176C263 7 302 33 302 94C302 132 288 156 270 172L311 263H171L147 193H137V263H0ZM137 72V129C158 129 166 119 166 100C166 81 158 72 137 72Z"/>
+  <path id="T" d="M0 7H235V103H186V263H49V103H0Z"/>
+ </defs>
+ <g fill="url(#gold)"><use xlink:href="#S"/>
+  <use xlink:href="#M" x="273"/>
+  <use xlink:href="#A" x="696"/>
+  <use xlink:href="#R" x="1034"/>
+  <use xlink:href="#T" x="1353"/>
+ </g>
+</svg>

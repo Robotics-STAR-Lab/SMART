@@ -22,6 +22,7 @@
   <a href="https://arxiv.org/abs/2612.09451"><img src="assets/paper.svg" alt="Paper on arXiv"></a>
   <a href="https://robotics-star.com/SMART/"><img src="assets/homepage.svg" alt="SMART project page"></a>
   <a href="#citation"><img src="assets/citation.svg" alt="Cite with BibTeX"></a>
+  <a href="#license"><img src="assets/license.svg" alt="Content license: CC BY-NC 4.0"></a>
 </p>
 
 <p align="center">
@@ -85,3 +86,11 @@
 ```
 
 *Code will come soon.*
+
+## License
+
+Unless otherwise noted, the SMART team's original documentation, figures, and videos in this repository and on the [project website](https://robotics-star.com/SMART/) are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+You may share and adapt these materials for noncommercial purposes. Please credit the SMART authors, link to the source and the [license](LICENSE), and indicate any changes.
+
+This license excludes the paper itself, third-party materials, and all software, including the website code. The SMART source code will be released separately under its own license.

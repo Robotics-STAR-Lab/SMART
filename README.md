@@ -21,8 +21,8 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2612.09451"><img src="assets/paper.svg" alt="Paper on arXiv"></a>
   <a href="https://robotics-star.com/SMART/"><img src="assets/homepage.svg" alt="SMART project page"></a>
-  <a href="#citation"><img src="assets/citation.svg" alt="Cite with BibTeX"></a>
-  <a href="#license"><img src="assets/license.svg" alt="Content license: CC BY-NC 4.0"></a>
+  <a href="https://www.bilibili.com/video/BV1uoyfzLEkR/"><img src="assets/video-bilibili.svg" alt="SMART overview on Bilibili"></a>
+  <a href="https://www.bilibili.com/video/BV1162mzVEED/"><img src="assets/home-demo.svg" alt="SMART home demo on Bilibili"></a>
 </p>
 
 <p align="center"><em>Code will come soon.</em></p>

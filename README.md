@@ -28,6 +28,10 @@
 <p align="center"><em>Code will come soon.</em></p>
 
 <p align="center">
+  <img src="assets/scene-memory.webp" width="720" alt="From neurons to SMART’s robot exploration loop, showing how the robot encodes observations, consolidates memory and chooses where to look next.">
+</p>
+
+<p align="center">
   <em>SMART uses gaps in its <strong>3D scene memory</strong> to decide where to look next.<br>Each observation refines the same memory the robot uses to navigate.</em>
 </p>
 
